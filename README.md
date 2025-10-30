@@ -5,7 +5,7 @@ Node.js backend API for the shopping cart.
 ## Important: Create .env File First!
 
 Before running, create a `.env` file in the backend folder:
-
+and for mongodb uri you have to setup the own 
 ```env
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/vibe-commerce
